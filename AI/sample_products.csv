@@ -1,0 +1,21 @@
+ProductID,Name,Category,Brand,UnitPrice,Color
+P001,Wireless Mouse,Accessories,LogiTech,29.99,Black
+P002,Ergo Keyboard,Accessories,KeyCo,49.99,Black
+P003,USB-C Hub,Accessories,Hubster,34.50,Gray
+P004,Noise Cancelling Headphones,Electronics,SoundMax,129.99,Black
+P005,Portable SSD 1TB,Electronics,FastDrive,119.00,Silver
+P006,4K Monitor,Electronics,ViewSharp,299.99,Black
+P007,Phone Case,Accessories,Caseify,12.99,Blue
+P008,Smartwatch,Electronics,WristTech,199.99,Black
+P009,Wireless Charger,Accessories,ChargeUp,24.99,White
+P010,Desk Lamp,Home,LightIt,39.99,White
+P011,Water Bottle,Home,Hydro,19.99,Blue
+P012,Running Shoes,Sports,FastFeet,89.99,Red
+P013,Cotton T-Shirt,Apparel,EveryWear,14.50,White
+P014,Backpack,Apparel,PackWell,59.99,Gray
+P015,Blender,Home,KitchenPro,79.99,Silver
+P016,Office Chair,Furniture,ComfortSeat,149.99,Black
+P017,Bluetooth Speaker,Electronics,SoundMax,59.99,Gray
+P018,Action Camera,Electronics,GoCapture,249.99,Black
+P019,Electric Toothbrush,Health,SmileCo,39.99,White
+P020,Coffee Maker,Home,BrewMaster,69.99,Black

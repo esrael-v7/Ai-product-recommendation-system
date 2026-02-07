@@ -1,0 +1,81 @@
+TransactionID,CustomerID,ProductID,Product,Date,UnitPrice,Quantity,Category,Brand
+T0001,CUST001,0834333001,Derby Shoes,2025-06-12,49.99,1,men_shoes_dressed,H&M
+T0002,CUST002,1258600003,Pile-Lined Slippers,2025-11-20,24.99,2,men_shoes_slippers,H&M
+T0003,CUST003,1036812001,Derby Shoes,2025-01-05,56.99,1,men_shoes_dressed,H&M
+T0004,CUST001,1112924002,Fleece-lined Slippers,2024-12-02,29.99,1,men_shoes_slippers,H&M
+T0005,CUST004,1119476020,Sneakers,2025-03-18,29.99,1,men_shoes_sneakers,H&M
+T0006,CUST005,1119476021,Sneakers,2025-08-09,29.99,1,men_shoes_sneakers,H&M
+T0007,CUST006,1238685001,Chelsea Boots,2024-11-30,49.99,1,men_shoes_boots,H&M
+T0008,CUST002,1072672004,Chelsea Boots,2024-09-15,59.99,1,men_shoes_boots,H&M
+T0009,CUST007,1250120001,Loafers,2025-02-20,49.99,1,men_shoes_loafers,H&M
+T0010,CUST008,1250116001,Chelsea Boots,2025-07-01,59.99,1,men_shoes_boots,H&M
+T0011,CUST009,1216144004,Sneakers,2025-05-05,34.99,2,men_shoes_sneakers,H&M
+T0012,CUST010,1238773001,Sneakers,2024-08-22,34.99,1,men_shoes_sneakers,H&M
+T0013,CUST003,1227974001,Chunky Derby Shoes,2025-10-11,54.99,1,men_shoes_dressed,H&M
+T0014,CUST001,0834333002,Derby Shoes,2025-04-08,49.99,1,men_shoes_dressed,H&M
+T0015,CUST004,1250012001,Boots,2025-06-30,74.99,1,men_shoes_boots,H&M
+T0016,CUST005,1072672007,Chelsea Boots,2024-07-19,59.99,1,men_shoes_boots,H&M
+T0017,CUST006,1250120002,Loafers,2025-09-05,49.99,1,men_shoes_loafers,H&M
+T0018,CUST002,1250008002,Teddy Fleece-Lined Slippers,2025-11-26,29.99,1,men_shoes_slippers,H&M
+T0019,CUST008,1227974002,Chunky Derby Shoes,2025-01-23,54.99,1,men_shoes_dressed,H&M
+T0020,CUST009,1238773002,Sneakers,2025-03-02,34.99,1,men_shoes_sneakers,H&M
+T0021,CUST010,0834333010,Derby Shoes,2025-02-14,49.99,2,men_shoes_dressed,H&M
+T0022,CUST001,1250120001,Loafers,2024-11-20,49.99,1,men_shoes_loafers,H&M
+T0023,CUST002,1250116001,Chelsea Boots,2024-12-15,59.99,1,men_shoes_boots,H&M
+T0024,CUST003,1216144004,Sneakers,2025-07-22,34.99,1,men_shoes_sneakers,H&M
+T0025,CUST004,1238773001,Sneakers,2025-05-18,34.99,1,men_shoes_sneakers,H&M
+T0026,CUST005,1227974001,Chunky Derby Shoes,2025-10-03,54.99,1,men_shoes_dressed,H&M
+T0027,CUST006,0834333001,Derby Shoes,2024-09-11,49.99,1,men_shoes_dressed,H&M
+T0028,CUST007,1258600003,Pile-Lined Slippers,2025-04-29,24.99,1,men_shoes_slippers,H&M
+T0029,CUST008,1036812001,Derby Shoes,2024-06-14,56.99,1,men_shoes_dressed,H&M
+T0030,CUST009,1112924002,Fleece-lined Slippers,2025-08-10,29.99,1,men_shoes_slippers,H&M
+T0031,CUST010,1119476020,Sneakers,2025-09-12,29.99,1,men_shoes_sneakers,H&M
+T0032,CUST001,1119476021,Sneakers,2024-10-08,29.99,1,men_shoes_sneakers,H&M
+T0033,CUST002,1238685001,Chelsea Boots,2025-11-02,49.99,1,men_shoes_boots,H&M
+T0034,CUST003,1072672004,Chelsea Boots,2025-06-16,59.99,1,men_shoes_boots,H&M
+T0035,CUST004,1250120001,Loafers,2025-03-04,49.99,2,men_shoes_loafers,H&M
+T0036,CUST005,1250116001,Chelsea Boots,2024-05-28,59.99,1,men_shoes_boots,H&M
+T0037,CUST006,1216144004,Sneakers,2025-01-09,34.99,1,men_shoes_sneakers,H&M
+T0038,CUST007,1238773001,Sneakers,2025-02-26,34.99,1,men_shoes_sneakers,H&M
+T0039,CUST008,1227974001,Chunky Derby Shoes,2024-11-03,54.99,1,men_shoes_dressed,H&M
+T0040,CUST009,0834333002,Derby Shoes,2025-12-10,49.99,1,men_shoes_dressed,H&M
+T0041,CUST010,1250012001,Boots,2025-07-30,74.99,1,men_shoes_boots,H&M
+T0042,CUST001,1072672007,Chelsea Boots,2025-06-01,59.99,1,men_shoes_boots,H&M
+T0043,CUST002,1250120002,Loafers,2025-05-07,49.99,1,men_shoes_loafers,H&M
+T0044,CUST003,1250008002,Teddy Fleece-Lined Slippers,2025-09-19,29.99,1,men_shoes_slippers,H&M
+T0045,CUST004,1227974002,Chunky Derby Shoes,2025-02-28,54.99,1,men_shoes_dressed,H&M
+T0046,CUST005,1238773002,Sneakers,2024-12-05,34.99,1,men_shoes_sneakers,H&M
+T0047,CUST006,0834333010,Derby Shoes,2025-03-31,49.99,1,men_shoes_dressed,H&M
+T0048,CUST007,1250120001,Loafers,2025-08-11,49.99,1,men_shoes_loafers,H&M
+T0049,CUST008,1250116001,Chelsea Boots,2025-10-25,59.99,1,men_shoes_boots,H&M
+T0050,CUST009,1216144004,Sneakers,2025-11-16,34.99,1,men_shoes_sneakers,H&M
+T0051,CUST010,1238685001,Chelsea Boots,2024-04-23,49.99,1,men_shoes_boots,H&M
+T0052,CUST001,1036812001,Derby Shoes,2024-03-12,56.99,1,men_shoes_dressed,H&M
+T0053,CUST002,1112924002,Fleece-lined Slippers,2025-12-01,29.99,1,men_shoes_slippers,H&M
+T0054,CUST003,1119476020,Sneakers,2025-07-15,29.99,1,men_shoes_sneakers,H&M
+T0055,CUST004,1119476021,Sneakers,2024-02-17,29.99,1,men_shoes_sneakers,H&M
+T0056,CUST005,1238685001,Chelsea Boots,2025-08-21,49.99,1,men_shoes_boots,H&M
+T0057,CUST006,1072672004,Chelsea Boots,2025-09-30,59.99,1,men_shoes_boots,H&M
+T0058,CUST007,1250120001,Loafers,2024-01-10,49.99,1,men_shoes_loafers,H&M
+T0059,CUST008,1250116001,Chelsea Boots,2025-02-06,59.99,1,men_shoes_boots,H&M
+T0060,CUST009,1216144004,Sneakers,2025-03-21,34.99,1,men_shoes_sneakers,H&M
+T0061,CUST010,1238773001,Sneakers,2025-06-04,34.99,1,men_shoes_sneakers,H&M
+T0062,CUST001,1227974001,Chunky Derby Shoes,2025-07-29,54.99,1,men_shoes_dressed,H&M
+T0063,CUST002,0834333001,Derby Shoes,2025-10-17,49.99,1,men_shoes_dressed,H&M
+T0064,CUST003,1258600003,Pile-Lined Slippers,2024-05-05,24.99,1,men_shoes_slippers,H&M
+T0065,CUST004,1036812001,Derby Shoes,2024-02-22,56.99,1,men_shoes_dressed,H&M
+T0066,CUST005,1112924002,Fleece-lined Slippers,2025-11-08,29.99,1,men_shoes_slippers,H&M
+T0067,CUST006,1119476020,Sneakers,2025-04-14,29.99,1,men_shoes_sneakers,H&M
+T0068,CUST007,1119476021,Sneakers,2025-09-09,29.99,1,men_shoes_sneakers,H&M
+T0069,CUST008,1238685001,Chelsea Boots,2025-01-29,49.99,1,men_shoes_boots,H&M
+T0070,CUST009,1072672004,Chelsea Boots,2025-08-04,59.99,1,men_shoes_boots,H&M
+T0071,CUST010,1250120001,Loafers,2024-06-18,49.99,1,men_shoes_loafers,H&M
+T0072,CUST001,1250116001,Chelsea Boots,2025-11-29,59.99,1,men_shoes_boots,H&M
+T0073,CUST002,1216144004,Sneakers,2024-10-12,34.99,1,men_shoes_sneakers,H&M
+T0074,CUST003,1238773001,Sneakers,2024-03-03,34.99,1,men_shoes_sneakers,H&M
+T0075,CUST004,1227974002,Chunky Derby Shoes,2024-08-24,54.99,1,men_shoes_dressed,H&M
+T0076,CUST005,0834333002,Derby Shoes,2025-05-27,49.99,1,men_shoes_dressed,H&M
+T0077,CUST006,1250012001,Boots,2025-11-11,74.99,1,men_shoes_boots,H&M
+T0078,CUST007,1072672007,Chelsea Boots,2025-10-02,59.99,1,men_shoes_boots,H&M
+T0079,CUST008,1250120002,Loafers,2024-11-01,49.99,1,men_shoes_loafers,H&M
+T0080,CUST009,1250008002,Teddy Fleece-Lined Slippers,2025-07-07,29.99,1,men_shoes_slippers,H&M
